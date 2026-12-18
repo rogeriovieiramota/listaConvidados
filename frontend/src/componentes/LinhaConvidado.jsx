@@ -1,0 +1,3 @@
+function formatarDataHora(valor) { if (!valor) return '  /  /       :  '; const partes = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(valor); return partes ? `${partes[3]}/${partes[2]}/${partes[1]} ${partes[4]}:${partes[5]}` : valor; }
+function mascararDocumento(tipo, documento) { if (!documento) return ''; return tipo === 'RG' ? 'RG •••.•••.•••-•' : 'CPF •••.•••.•••-••'; }
+export default function LinhaConvidado({ convidado }) { return <><tr className="linha-vazia" aria-hidden="true"><td colSpan="4"></td></tr><tr className="linha-registro"><td>{convidado.NOME}</td><td>{mascararDocumento(convidado.TIPODOCUMENTO, convidado.DOCUMENTOCPF)}</td><td className="data">{formatarDataHora(convidado.DATAHORACONFIRMACAO)}</td><td>{convidado.EMAIL || ''}</td></tr></>; }

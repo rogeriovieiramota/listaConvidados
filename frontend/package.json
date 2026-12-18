@@ -1,0 +1,19 @@
+{
+  "name": "lista-convidados-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "desenvolver": "vite --host 127.0.0.1",
+    "compilar": "vite build",
+    "visualizar": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0",
+    "@vitejs/plugin-react": "^4.4.0"
+  }
+}

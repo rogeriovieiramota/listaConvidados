@@ -1,0 +1,6 @@
+export const convidadosIniciais = [
+  { NOME: 'Maria Souza', DOCUMENTOCPF: '00000000000', TIPODOCUMENTO: 'CPF', DATAHORACONFIRMACAO: '2025-01-08T12:15:00', EMAIL: 'rogerio.vieira.mota@gmail.com' },
+  { NOME: 'OSÉ Souza', DOCUMENTOCPF: '00000000000', TIPODOCUMENTO: 'CPF', DATAHORACONFIRMACAO: null, EMAIL: 'ose.souza@gmail.com' },
+  { NOME: 'PEDRO PAULO', DOCUMENTOCPF: '000000000', TIPODOCUMENTO: 'RG', DATAHORACONFIRMACAO: '2025-01-08T12:15:00', EMAIL: 'pedro.paulo@gmail.com' },
+  { NOME: 'ROSÉ Souza', DOCUMENTOCPF: null, TIPODOCUMENTO: null, DATAHORACONFIRMACAO: null, EMAIL: null }
+];
